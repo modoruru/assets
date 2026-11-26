@@ -37,5 +37,28 @@
   "modoru.welcome_message.time.night": "night",
   "modoru.welcome_message.weather.sun": "sunny",
   "modoru.welcome_message.weather.rain": "rainy",
-  "modoru.welcome_message.weather.storm": "stormy"
+  "modoru.welcome_message.weather.storm": "stormy",
+
+  "modoru.options.toggle.on": "ON",
+  "modoru.options.toggle.off": "OFF",
+
+  "modoru.options.option.particle.tooltip": "Enable beauty particles which spawns around you and when you are damaging an entity. Other players see your particles too, but two times fewer. Works only with subscription!",
+  "modoru.options.option.particle.cherry": "Cherry",
+  "modoru.options.option.particle.pale": "Pale Oak",
+  "modoru.options.option.particle.disable": "OFF",
+
+  "modoru.options.option.skip_lobby": "Skip lobby",
+  "modoru.options.option.skip_lobby.tooltip": "Skip lobby when possible.",
+
+  "modoru.options.option.welcome_message": "Welcome message",
+  "modoru.options.option.welcome_message.tooltip": "Receive a welcome message when you enter the server (if you left more than 6 hours ago).",
+
+  "modoru.options.option.personal_mentions": "Personal mentions",
+  "modoru.options.option.personal_mentions.tooltip": "Allows other players to mention you in chat using your @username.",
+
+  "modoru.options.option.global_chat": "Global chat",
+  "modoru.options.option.global_chat.tooltip": "Enables global chat visibility",
+
+  "modoru.options.option.receive_group_invitations": "Receive group invitations",
+  "modoru.options.option.receive_group_invitations.tooltip": "Allows group owners to invite you to their groups."
 }
