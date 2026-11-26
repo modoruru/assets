@@ -6,7 +6,7 @@ on:
       - "main"
 
 jobs:
-  synchronize-with-crowdin:
+  upload-translations-sources:
     runs-on: ubuntu-latest
     permissions:
       contents: write

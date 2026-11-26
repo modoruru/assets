@@ -4,7 +4,7 @@ on:
   workflow_dispatch: {}
 
 jobs:
-  synchronize-with-crowdin:
+  download-translations:
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -17,7 +17,7 @@ jobs:
       - name: Crowdin Action
         uses: crowdin/github-action@v2
         with:
-          upload_sources: true
+          upload_sources: false
           upload_translations: false
           download_translations: true
           
